@@ -28,11 +28,10 @@
   "author": "Sagynbek Kenzhebaev",
   "license": "ISC",
   "devDependencies": {
-    "@types/node": "14.0.14",
-    "ts-node": "8.10.2",
-    "typescript": "3.9.5"
+    "@types/node": "^22.20.8",
+    "ts-node": "^10.9.2",
+    "typescript": "~5.9"
   },
-  "dependencies": {},
   "repository": {
     "type": "git",
     "url": "git+https://github.com/sagynbek/ntransform.git"
